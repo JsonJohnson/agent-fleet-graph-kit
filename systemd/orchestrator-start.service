@@ -1,0 +1,8 @@
+[Unit]
+Description=Start or resume the agent orchestrator when the run is ACTIVE
+
+[Service]
+Type=oneshot
+# Required: without it systemd kills the tmux server this oneshot just started.
+KillMode=process
+ExecStart=%h/agent-fleet-kit/scripts/orchestrator-start.sh
