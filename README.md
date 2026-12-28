@@ -61,6 +61,9 @@ agent CLI you can start non-interactively (shown as `agent-cli`; substitute your
 - [Loop and graph engineering for AI agents](https://jsonj.net/writing/loops-and-graphs/)
 - [What is a software factory?](https://jsonj.net/writing/software-factory/)
 - [AI agent swarm or graph? What the tests say](https://jsonj.net/writing/graph-or-swarm/)
+- [Testing AI agents with fixed cases and known answers](https://jsonj.net/writing/testing-agents/)
+- [How to cancel a job and leave nothing behind](https://jsonj.net/writing/stopping-a-job/)
+- [Green tests that tested the wrong thing](https://jsonj.net/writing/green-wrong-test/)
 - [Harness engineering](https://jsonj.net/writing/harness-engineering/)
 - [Wilbur](https://github.com/JsonJohnson/wilbur), a local agent harness for the terminal and VS Code, driven entirely by
   models on your own GPU. Open source.

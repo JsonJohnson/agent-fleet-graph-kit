@@ -8,7 +8,7 @@ This folder describes the graph that my agents work by. You can watch it run at 
 | [`graph.json`](graph.json) | The graph as data: 9 steps, 19 ways, and the parts around them |
 | [`check_graph.py`](check_graph.py) | Checks that every result has a next step and every circle has an end |
 | `graph-light.svg`, `graph-dark.svg` | The main ways as a drawing |
-| `live-graph.webp` | A picture of the live page, 27 December 2026 |
+| `live-graph.webp` | A picture of the live page, 28 December 2026 |
 
 These are documents and data. The programs that run the graph are not in this repository. The
 [roadmap](../../ROADMAP.md) says what is planned.
@@ -105,7 +105,7 @@ wrong one.
 
 ## The parts around the steps
 
-"Runs" means in use on 27 December 2026.
+"Runs" means in use on 28 December 2026.
 
 | Part | What it does | State |
 | --- | --- | --- |
@@ -117,7 +117,7 @@ wrong one.
 | Failure report | One page of evidence that travels back with a failed change | Runs |
 | Automatic replanning | Sends a change back after the third failure in a row. Nobody has to notice it | Runs |
 | Integration test | Tests the joined state of a release, not only each change alone | Runs |
-| Audit trail | One record per change, from the wanted result to the release | The program is ready. No change has a record yet |
+| Audit trail | One record per change, from the wanted result to the release | Runs since 28 December 2026. Older changes have no record |
 | Guardrails | A program that checks what an agent is about to do and refuses what no agent may do | Runs |
 | Sandbox | A closed room for one agent: one copy of one project, no keys. Only the changed lines come out | Runs for agents that the start program starts |
 | Monitoring | A program looks at the whole run without an AI model. It speaks only when something is new or stuck | Runs |
@@ -125,12 +125,14 @@ wrong one.
 | Maintenance | Looks for unused code, old notes and slow test steps. At most one job a day, proposals only | Runs |
 
 The work is spread over three machines: a build server, a test server and a laptop. The laptop is where I steer from.
+The live page also lists a "Windows build VM". That is a virtual machine on the build server, not a fourth machine.
 
 ## The live page
 
-[![The live page: cards for each step, with the work in it](live-graph.webp)](https://jsonj.net/graph/)
+[![The live page on 28 December 2026: a card for each step with the work in it, the ways between them, and below that the platform controls, the resources, the loops, the figures of the last 7 days and the event log](live-graph.webp)](https://jsonj.net/graph/)
 
-The page only shows. It can't start or stop anything. It shows numbers instead of the names of the work.
+The page only shows. It can't start or stop anything. It shows numbers instead of the names of the work. A few projects
+are named, the rest is called "Other work".
 
 ## Fields of `graph.json`
 
@@ -196,4 +198,7 @@ Some of my write-ups and pictures still use the older names.
 - [Loop and graph engineering for AI agents](https://jsonj.net/writing/loops-and-graphs/)
 - [What is a software factory?](https://jsonj.net/writing/software-factory/)
 - [AI agent swarm or graph? What the tests say](https://jsonj.net/writing/graph-or-swarm/)
+- [Testing AI agents with fixed cases and known answers](https://jsonj.net/writing/testing-agents/)
+- [How to cancel a job and leave nothing behind](https://jsonj.net/writing/stopping-a-job/)
+- [Green tests that tested the wrong thing](https://jsonj.net/writing/green-wrong-test/)
 - [What the graph needs from a harness, with Wilbur as the example](../harness/wilbur.md)
