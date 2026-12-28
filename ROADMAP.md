@@ -21,7 +21,7 @@ The smallest set that is useful by itself, on one computer, without a GPU:
 
 ## After that
 
-- Automatic replanning, failure reports, root causes, flaky tests, the audit trail and one way to release.
+- Automatic replanning, failure reports, failure triage, flaky tests, the audit trail and one way to release.
 - The sandbox, and a program that starts agents by itself. The sandbox gets an independent check first.
 - Adapters for harnesses. [Wilbur](docs/harness/wilbur.md) is the worked example. The graph should work with any agent
   that has a command line.

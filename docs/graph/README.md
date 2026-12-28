@@ -98,7 +98,7 @@ wrong one.
 2. It goes to the orchestrator, not straight back to the builder.
 3. A failed test run brings a **failure report**: the first error, a few lines of the log, the command to see it
    again, and what changed since the last green run. It holds evidence, never the rejected solution.
-4. The failure gets one **root cause**: the task, the builder, the verifier, the tools or the machine. The lesson goes
+4. **Failure triage** gives the failure one cause: the task, the builder, the verifier, the tools or the machine. The lesson goes
    to the one who caused it. Without evidence the cause stays open.
 5. A fresh builder starts with a revised brief.
 6. After the third failure in a row nothing is tested again without a new plan.
@@ -113,7 +113,7 @@ wrong one.
 | Independent review | The last pass must come from a verifier who has judged this change twice at most | Runs |
 | Job routing (CPU or GPU) | Each job says what it needs. A GPU job never falls back to the processor in silence | Runs. Some older test starters don't name their kind yet |
 | Flaky tests | Finds tests that were green and red on the same commit | Runs |
-| Root cause | One cause for each failure | Runs |
+| Failure triage | One cause for each failure | Runs |
 | Failure report | One page of evidence that travels back with a failed change | Runs |
 | Automatic replanning | Sends a change back after the third failure in a row. Nobody has to notice it | Runs |
 | Integration test | Tests the joined state of a release, not only each change alone | Runs |
@@ -121,7 +121,7 @@ wrong one.
 | Guardrails | A program that checks what an agent is about to do and refuses what no agent may do | Runs |
 | Sandbox | A closed room for one agent: one copy of one project, no keys. Only the changed lines come out | Runs for agents that the start program starts |
 | Monitoring | A program looks at the whole run without an AI model. It speaks only when something is new or stuck | Runs |
-| Approval queue | What only a person can decide, each with a recommended answer | Runs |
+| Escalations | What only a person can decide, each with a recommended answer | Runs |
 | Maintenance | Looks for unused code, old notes and slow test steps. At most one job a day, proposals only | Runs |
 
 The work is spread over three machines: a build server, a test server and a laptop. The laptop is where I steer from.
@@ -179,7 +179,7 @@ Some of my write-ups and pictures still use the older names.
 | Quick check | Preflight check |
 | Fresh look | Independent review |
 | Unsteady tests | Flaky tests |
-| Cause | Root cause |
+| Cause | Failure triage |
 | Failure packet | Failure report |
 | New plan by itself | Automatic replanning |
 | Release check, joint test | Integration test |
@@ -187,7 +187,7 @@ Some of my write-ups and pictures still use the older names.
 | Guard | Guardrails |
 | Sealed workspace | Sandbox |
 | Watcher | Monitoring |
-| Decisions for me | Approval queue |
+| Decisions for me | Escalations |
 | Upkeep | Maintenance |
 | Unknown (a verdict or test run) | Inconclusive |
 
