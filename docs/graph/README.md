@@ -195,6 +195,8 @@ Some of my write-ups and pictures still use the older names.
 
 ## Read more
 
+- [The swarm](https://jsonj.net/swarm/), live and as a replay: agents without an orchestrator. It is separate code, not part of
+  this graph or this kit
 - [Loop and graph engineering for AI agents](https://jsonj.net/writing/loops-and-graphs/)
 - [What is a software factory?](https://jsonj.net/writing/software-factory/)
 - [AI agent swarm or graph? What the tests say](https://jsonj.net/writing/graph-or-swarm/)

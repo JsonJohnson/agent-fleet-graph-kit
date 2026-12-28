@@ -26,6 +26,11 @@ The smallest set that is useful by itself, on one computer, without a GPU:
 - Adapters for harnesses. [Wilbur](docs/harness/wilbur.md) is the worked example. The graph should work with any agent
   that has a command line.
 
+## Not in the package
+
+The [swarm](https://jsonj.net/swarm/), a group of agents without an orchestrator, is separate code and is not part of this
+kit.
+
 ## Settings and setup
 
 Everything that belongs to one person's machines should be a setting, in one file:

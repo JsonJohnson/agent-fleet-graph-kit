@@ -8,6 +8,9 @@ It also holds the description of the graph that my agents work by: the steps, th
 way. You can watch that graph at <https://jsonj.net/graph/>. The programs that run it are not in this repository; the
 [roadmap](ROADMAP.md) says what is planned.
 
+There is also a small swarm: agents that share a board and have no orchestrator. You can watch it at
+<https://jsonj.net/swarm/>. It is separate code and not part of this kit.
+
 The kit is not tied to one agent product. Only `hooks/claim_guard.py` expects the tool names of Claude Code (`Write`,
 `Edit`, `Bash`); change them for another one. The examples assume Linux with systemd user units and tmux, and an
 agent CLI you can start non-interactively (shown as `agent-cli`; substitute your own).
@@ -57,6 +60,7 @@ agent CLI you can start non-interactively (shown as `agent-cli`; substitute your
 ## More
 
 - <https://jsonj.net/> and the live graph: <https://jsonj.net/graph/>
+- The swarm, live and as a replay: <https://jsonj.net/swarm/> (separate code, not in this kit)
 - [Running unattended AI agent fleets](https://jsonj.net/writing/agent-fleets/)
 - [Loop and graph engineering for AI agents](https://jsonj.net/writing/loops-and-graphs/)
 - [What is a software factory?](https://jsonj.net/writing/software-factory/)
