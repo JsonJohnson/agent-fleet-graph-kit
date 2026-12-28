@@ -1,0 +1,60 @@
+# PROPOSAL. No program reads this file yet. Names and defaults can change.
+# One place for the settings of the graph. See ROADMAP.md.
+
+[me]
+owner = "Me"                      # the word for the person, on the page
+
+[[machine]]                       # one block for each machine
+name = "this-computer"
+label = "This computer"
+role = "main"                     # main, tests or seat
+test_slots = 1                    # full test runs at once
+max_load = 8                      # a further test run waits above this load
+
+[[project]]                       # one block for each project
+name = "example"
+folder = "/path/to/example"
+show = false                      # false: the page says "Other work" instead of the name
+test_command = "make test"
+main_branch = "main"
+
+[agents]
+at_once = 4
+builders_per_verifier = 4
+time_box_minutes = 45
+helpers = 2                       # helpers of one agent at once
+looks = 3                         # looks of one verifier at one change
+new_plan_after = 3                # failures in a row
+drop_after = 5                    # new plans
+
+[harness]
+use = "wilbur"                    # a named harness, or your own command
+builder_model = ""
+verifier_model = ""
+
+[budget]                          # in percent of your own limit
+usage_command = ""                # prints the used percent; empty: only the number of starts counts
+stop_week = 80
+starts_day = 6
+
+[gpu]
+cards = 0                         # 0: the step for GPU jobs is not drawn
+
+[sandbox]
+on = true                         # Linux only
+memory = "4G"
+processors = 2
+
+[page]
+title = "Graph"
+address = "127.0.0.1"             # only this computer
+port = 8787
+upload_url = ""                   # empty: nothing leaves this computer
+
+[rules]
+merge = "auto"
+release = "me"                    # a release asks first
+
+[private]
+never_read = []                   # folders
+never_name = []                   # words that must not get on the page
