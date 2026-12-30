@@ -4,6 +4,6 @@ Description=Usage cap backstop (hold, then stop) for the agent orchestrator
 [Service]
 Type=oneshot
 KillMode=process
-ExecStart=%h/agent-fleet-kit/scripts/usage-cap.sh
+ExecStart=%h/agent-fleet-graph-kit/scripts/usage-cap.sh
 # 1 = stopped at cap, 2 = could not measure: both are reported states, not unit failures.
 SuccessExitStatus=1 2

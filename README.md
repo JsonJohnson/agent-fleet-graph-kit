@@ -1,4 +1,4 @@
-# Agent fleet starter kit
+# Agent Fleet Graph Kit
 
 Templates, rules and small working scripts for running AI coding agents unattended, taken from three months of doing it
 (September to December 2026) and cleaned up for reuse. The reasoning behind every piece is in the write-up:
